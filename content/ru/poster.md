@@ -3,6 +3,8 @@ title: Афиша
 order: 2
 ---
 
+28.02.2027 - сольный концерт в <a href="https://kozlovclub.ru/event/andrej-vinogradov-87/">клубе Алексея Козлова</a> (Москва, Россия)
+
 24.01.2027 - сольный концерт в <a href="https://kozlovclub.ru/event/andrej-vinogradov-85-2/">клубе Алексея Козлова</a> (Москва, Россия)
 
 16.01.2027 — участие в проекте <a href="https://www.belcantofund.com/actions/41461-sobor-svyatogo-andreya//">«Дудук и колёсная лира» </a>(Москва. Англиканский собор Святого Андрея. Фонд Бельканто)
